@@ -1,1 +1,3 @@
 vless://6c8d0d37-a4ba-47e9-9cdc-f8bfd668485c@194.55.239.206:443?alpn=h2&encryption=none&fp=qq&mode=gun&security=tls&serviceName=bedfe5b80d03&sni=cdn.land-new.shop&type=grpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%94%20%2324
+vless://6c8d0d37-a4ba-47e9-9cdc-f8bfd668485c@194.55.239.206:443?encryption=none&fp=qq&mode=gun&security=tls&serviceName=bedfe5b80d03&sni=cdn.land-new.shop&type=grpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%94%20%2325
+vless://da143c0c-67c1-47ac-b796-36c597e8f74a@188.225.45.218:8451?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=N8OP9B8bvNM7iIEl6PWpn6BMqP3hOueQdcguqZTmmX8&security=reality&sid=fc56915f7c9edbbd&sni=www.samsung.com&type=raw#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%94%20%2326
