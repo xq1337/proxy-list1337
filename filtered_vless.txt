@@ -1,2 +1,0 @@
-vless://c0b4e3ab-ab4b-4736-898e-b04fa5e532f8@31.177.111.156:443?alpn=http%2F1.1&encryption=none&fp=firefox&host=31.177.111.156&path=%2Fstatic%2Fevents%2F91b3d224a202%2F&security=tls&sni=31.177.111.156&type=ws#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%94%20%2313
-vless://60de66e0-c6e2-486a-9201-77e377a2818b@45.9.24.11:443?alpn=http%2F1.1&encryption=none&fp=firefox&host=rpc.vostok-erp.com&path=%2Fcheckout%2Fstep%2FEt5l3j_oonLW&security=tls&sni=rpc.vostok-erp.com&type=ws#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%94%20%2314
