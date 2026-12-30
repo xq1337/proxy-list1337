@@ -1,1 +1,0 @@
-vless://e5d102d6-f92d-49b3-b76d-aea48eaf8bc8@95.163.181.40:443?alpn=http%2F1.1&encryption=none&fp=qq&host=de1.fashion.beer&path=%2F3e4a1050df8abf5b&security=tls&sni=de1.fashion.beer&type=ws#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%94%20%231
